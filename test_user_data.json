@@ -1,0 +1,88 @@
+{
+  "version": "1.0",
+  "exportTime": "2025-09-14T10:30:00.000Z",
+  "userData": {
+    "userAnswers": [
+      {
+        "questionId": "test_001",
+        "questionType": "choice",
+        "content": "勾股定理测试题：在直角三角形ABC中，∠C=90°，AC=3，BC=4，求AB的长度。",
+        "userAnswer": "A",
+        "correctAnswer": "A",
+        "isCorrect": true,
+        "knowledgePoint": "勾股定理",
+        "difficulty": "low",
+        "timestamp": "2025-09-13T10:25:00.000Z"
+      },
+      {
+        "questionId": "test_002",
+        "questionType": "choice",
+        "content": "实数运算测试题：计算√8 + √18 = ?",
+        "userAnswer": "B",
+        "correctAnswer": "C",
+        "isCorrect": false,
+        "knowledgePoint": "实数",
+        "difficulty": "medium",
+        "timestamp": "2025-09-12T10:20:00.000Z"
+      },
+      {
+        "questionId": "test_003",
+        "questionType": "choice",
+        "content": "一次函数测试题：y = 2x + 1的斜率是多少？",
+        "userAnswer": "A",
+        "correctAnswer": "A",
+        "isCorrect": true,
+        "knowledgePoint": "一次函数",
+        "difficulty": "high",
+        "timestamp": "2025-09-11T10:15:00.000Z"
+      }
+    ],
+    "favorites": [
+      {
+        "id": "test_001",
+        "content": "勾股定理测试题",
+        "knowledgePoint": "勾股定理",
+        "difficulty": "low",
+        "favoritedTime": "2025-09-13T10:26:00.000Z"
+      }
+    ],
+    "errorBook": [
+      {
+        "questionId": "test_002",
+        "questionType": "choice",
+        "content": "实数运算测试题：计算√8 + √18 = ?",
+        "correctAnswer": "5√2",
+        "userAnswer": "4√2",
+        "explanation": "√8 = 2√2，√18 = 3√2，所以√8 + √18 = 2√2 + 3√2 = 5√2",
+        "knowledgePoint": "实数",
+        "difficulty": "medium",
+        "errorCount": 1,
+        "firstErrorTime": "2025-09-12T10:20:00.000Z",
+        "lastErrorTime": "2025-09-12T10:20:00.000Z",
+        "isCorrect": false
+      }
+    ],
+    "statistics": {
+      "totalQuestions": 3,
+      "correctAnswers": 2,
+      "accuracy": 67,
+      "lastPracticeTime": "2025-09-13T10:25:00.000Z"
+    },
+    "settings": {
+      "theme": "default",
+      "practiceMode": "random",
+      "questionCount": 20,
+      "autoNext": true,
+      "immediateFeedback": true,
+      "enableTimer": false,
+      "soundEffects": true,
+      "animations": true,
+      "showTooltips": true
+    },
+    "importedProblems": {
+      "low": [],
+      "medium": [],
+      "high": []
+    }
+  }
+}
